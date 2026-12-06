@@ -34,7 +34,7 @@ Het logo zit in het script zelf, dus er zijn geen losse afbeeldingen nodig.
 <link rel="apple-touch-icon" href="https://mismi65.github.io/mop-brand/icons/apple-touch-icon.png">
 ```
 
-Gebruik het MOP-favicon alleen voor apps zonder eigen merk (TeamTune en MoralCompass houden hun eigen icoon).
+Gebruik het MOP-favicon alleen voor apps zonder eigen merk.
 
 ## Kleuren
 
@@ -46,7 +46,7 @@ Letter: Inter (ExtraBold voor "MOP", Regular voor de ondertitel).
 
 - Footer-variant onderaan apps, standaard 28 px hoog, nooit kleiner dan 20 px.
 - Op donkere achtergrond de donkere variant.
-- In TeamTune en MoralCompass is MOP de bescheiden afzender: klein, onderaan, nooit naast of boven hun eigen logo.
+- TeamTune en MoralCompass hebben een eigen merk: daar komt géén MOP-logo (besluit 6 dec 2026).
 - Niet uitrekken, herkleuren of versieren; houd rondom minstens één kleurstreek-breedte vrij.
 
 Het beeldmerk is gebaseerd op een schilderij van Mike (december 2026): ideeën die uit een hoofd ontspruiten.
