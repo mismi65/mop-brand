@@ -18,6 +18,7 @@ Huisstijlpagina: https://mismi65.github.io/mop-brand/ (zodra GitHub Pages aan st
 <script src="https://mismi65.github.io/mop-brand/footer/mop-footer.js" defer></script>
 <mop-footer></mop-footer>                <!-- lichte achtergrond -->
 <mop-footer theme="dark"></mop-footer>   <!-- donkere achtergrond -->
+<mop-footer theme="auto"></mop-footer>   <!-- volgt licht/donker van het apparaat -->
 ```
 
 Opties: `label="Gemaakt door"` (of `label=""` voor alleen het logo), `href="https://…"`, `size="24"` (logohoogte in px, standaard 28).
