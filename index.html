@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MOP huisstijl – Mike Online Productions</title>
+<link rel="icon" href="icons/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<script src="footer/mop-footer.js" defer></script>
+<style>
+  :root { --ink:#2B2730; --muted:#6B6670; --bg:#FAF9FB; --dark:#1C1A20; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:16px/1.55 Inter, system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--ink); background:var(--bg); }
+  main { max-width:860px; margin:0 auto; padding:48px 20px 24px; }
+  h1 { font-size:28px; margin:0 0 4px; } h2 { font-size:19px; margin:40px 0 12px; }
+  p.lead { color:var(--muted); margin:0 0 28px; }
+  .hero { background:#fff; border-radius:16px; padding:28px; box-shadow:0 1px 3px rgba(0,0,0,.06); }
+  .hero img { width:100%; max-width:520px; display:block; margin:0 auto; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px; }
+  .card { background:#fff; border-radius:12px; padding:16px; box-shadow:0 1px 3px rgba(0,0,0,.06); }
+  .card.dark { background:var(--dark); color:#eee; }
+  .card img { height:72px; display:block; margin:6px auto 12px; }
+  .card a { font-size:13px; color:inherit; }
+  .swatches { display:flex; flex-wrap:wrap; gap:10px; }
+  .sw { width:112px; border-radius:10px; overflow:hidden; background:#fff; box-shadow:0 1px 3px rgba(0,0,0,.06); font-size:12px; }
+  .sw div { height:56px; } .sw span { display:block; padding:6px 8px; }
+  code, pre { font-family: ui-monospace, Menlo, Consolas, monospace; font-size:13px; }
+  pre { background:#fff; border-radius:10px; padding:14px; overflow:auto; box-shadow:0 1px 3px rgba(0,0,0,.06); }
+  ul { padding-left:20px; }
+  .demo { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+  .demo > div { border-radius:12px; } .demo .l { background:#fff; } .demo .d { background:var(--dark); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Mike Online Productions</h1>
+  <p class="lead">Huisstijl en logobestanden van MOP. Het beeldmerk: ideeën die uit een hoofd ontspruiten, gebaseerd op een schilderij van Mike.</p>
+
+  <div class="hero"><img src="logo/mop-logo-horizontaal.svg" alt="Mike Online Productions logo"></div>
+
+  <h2>Logo's</h2>
+  <div class="grid">
+    <div class="card"><img src="logo/mop-logo-mark.svg" alt=""><a href="logo/mop-logo-mark.svg" download>Beeldmerk (SVG)</a></div>
+    <div class="card"><img src="logo/mop-logo-horizontaal.svg" alt=""><a href="logo/mop-logo-horizontaal.svg" download>Horizontaal (SVG)</a></div>
+    <div class="card dark"><img src="logo/mop-logo-horizontaal-donker.svg" alt=""><a href="logo/mop-logo-horizontaal-donker.svg" download>Horizontaal donker (SVG)</a></div>
+    <div class="card"><img src="logo/mop-footer.svg" alt=""><a href="logo/mop-footer.svg" download>Footer licht (SVG)</a></div>
+    <div class="card dark"><img src="logo/mop-footer-donker.svg" alt=""><a href="logo/mop-footer-donker.svg" download>Footer donker (SVG)</a></div>
+    <div class="card"><img src="logo/mop-logo-512.png" alt=""><a href="logo/mop-logo-512.png" download>Beeldmerk 512 px (PNG)</a></div>
+  </div>
+
+  <h2>Kleuren</h2>
+  <div class="swatches">
+    <div class="sw"><div style="background:#E53935"></div><span>Rood #E53935</span></div>
+    <div class="sw"><div style="background:#FB8C00"></div><span>Oranje #FB8C00</span></div>
+    <div class="sw"><div style="background:#FDD835"></div><span>Geel #FDD835</span></div>
+    <div class="sw"><div style="background:#43A047"></div><span>Groen #43A047</span></div>
+    <div class="sw"><div style="background:#1E88E5"></div><span>Blauw #1E88E5</span></div>
+    <div class="sw"><div style="background:#2B2730"></div><span>Inkt #2B2730</span></div>
+    <div class="sw"><div style="background:#6B6670"></div><span>Grijs #6B6670</span></div>
+  </div>
+  <p>Letter: <strong>Inter</strong> (ExtraBold voor "MOP", Regular voor "Mike Online Productions").</p>
+
+  <h2>Regels</h2>
+  <ul>
+    <li>Gebruik onderaan apps de footer-variant (beeldmerk + "MOP"), standaard 28 px hoog, nooit kleiner dan 20 px.</li>
+    <li>Op een donkere achtergrond altijd de donkere variant.</li>
+    <li>In TeamTune en MoralCompass is MOP de bescheiden afzender: klein, onderaan, nooit naast of boven hun eigen logo.</li>
+    <li>Niet uitrekken, niet herkleuren, geen schaduw of rand toevoegen. Houd rondom minstens de breedte van één kleurstreek vrij.</li>
+  </ul>
+
+  <h2>Footer in je app</h2>
+  <p>Twee regels, werkt in gewone HTML en in React:</p>
+<pre>&lt;script src="https://mismi65.github.io/mop-brand/footer/mop-footer.js" defer&gt;&lt;/script&gt;
+&lt;mop-footer&gt;&lt;/mop-footer&gt;                &lt;!-- lichte achtergrond --&gt;
+&lt;mop-footer theme="dark"&gt;&lt;/mop-footer&gt;   &lt;!-- donkere achtergrond --&gt;</pre>
+  <p>Optioneel: <code>label="Gemaakt door"</code> (of <code>label=""</code> voor alleen het logo), <code>href="…"</code>, <code>size="24"</code>.</p>
+  <div class="demo">
+    <div class="l"><mop-footer></mop-footer></div>
+    <div class="d"><mop-footer theme="dark"></mop-footer></div>
+  </div>
+</main>
+<mop-footer></mop-footer>
+</body>
+</html>
